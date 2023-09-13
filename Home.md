@@ -1,11 +1,11 @@
-# :star:UTN-FRSR-Programación - Wiki:star:
+# <img width="100" height="100" src="https://img.icons8.com/clouds/100/workstation.png" alt="workstation"/>UTN-FRSR-Programación - Wiki<img width="100" height="100" src="https://img.icons8.com/clouds/100/workstation.png" alt="workstation"/>
 
 
 Bienvenidos, aquí encontrarán todos mis estudios de Programación en la **Universidad Tecnológica Nacional**(**UTN**) (Sede: Mendoza- San Rafael).
 
 Voy a crear un repositorio por cada materia cursada, en esta lista encontrarán los links a los mismos:
 
-## :computer: -> Pre ingreso
+## <img width="40" height="40" src="https://img.icons8.com/clouds/40/workstation.png" alt="workstation"/> Pre ingreso
 
 | PreIngreso |
 | -----------|
@@ -13,9 +13,7 @@ Voy a crear un repositorio por cada materia cursada, en esta lista encontrarán 
 
 ---
 
-## :book: Primer año
-
-### :computer: Primer semestre
+##  <img width="40" height="40" src="https://img.icons8.com/clouds/40/workstation.png" alt="workstation"/> Primer año - Primer semestre
 
 | [**1er Año - 1er Semestre**](https://github.com/eugenia1984/UTN-FRSR-Programacion/tree/main/01_year/01_semester) |
 | ---------------------- |
@@ -25,7 +23,11 @@ Voy a crear un repositorio por cada materia cursada, en esta lista encontrarán 
 | [Inglés 1](https://github.com/eugenia1984/UTN-FRSR-Programacion/tree/main/01_year/01_semester/ingles)  <img src="https://img.icons8.com/emoji/30/null/party-popper.png"/>aprobado con **9** |
 | [Laboratorio de computación 1](https://github.com/eugenia1984/UTN-FRSR-Programacion/tree/main/01_year/01_semester/laboratorio1)  <img src="https://img.icons8.com/emoji/30/null/party-popper.png"/>aprobado con **9** |
 
-### :computer: Segundo semestre
+
+---
+
+
+##  <img width="40" height="40" src="https://img.icons8.com/clouds/40/workstation.png" alt="workstation"/> Primer año - Segundo semestre
 
 | [**1er Año - 2do Semestre**](https://github.com/eugenia1984/UTN-FRSR-Programacion-1year-2semester) |
 | ---------------------- |
@@ -38,10 +40,8 @@ Voy a crear un repositorio por cada materia cursada, en esta lista encontrarán 
 
 ---
 
-## :book: Segundo año
+##  <img width="40" height="40" src="https://img.icons8.com/clouds/40/workstation.png" alt="workstation"/> Segundo año - Primer semestre
 
-
-### :computer: Primer semestre
 
 | [**2do Año - 1er Semestre**](https://github.com/eugenia1984/UTN-FRSR-Programacion/tree/main/2do_anio_1er_semestre) |
 | ---------------------- |
@@ -51,8 +51,9 @@ Voy a crear un repositorio por cada materia cursada, en esta lista encontrarán 
 | [Elementos de la investigación Operativa](https://github.com/eugenia1984/UTN-FRSR-Programacion/tree/main/2do_anio_1er_semestre/elementos_de_la_investigacion_operativa) <img src="https://img.icons8.com/emoji/30/null/party-popper.png"/> aprobado con **10** |
 | [Laboratorio de Computación 3](https://github.com/eugenia1984/UTN-FRSR-Programacion/tree/main/2do_anio_1er_semestre/laboratorioIII) <img src="https://img.icons8.com/emoji/30/null/party-popper.png"/> aprobado con **10** |
 
+---
 
-### :computer: Segundo semestre
+##  <img width="40" height="40" src="https://img.icons8.com/clouds/40/workstation.png" alt="workstation"/> Segundo año - Segundo semestre
 
 | 2do Año - 2do Semestre |
 | ---------------------- |
@@ -63,7 +64,7 @@ Voy a crear un repositorio por cada materia cursada, en esta lista encontrarán 
 
 ---
 
-## Stack teconológico 🛠️
+##  <img width="40" height="40" src="https://img.icons8.com/clouds/40/workstation.png" alt="workstation"/> Stack teconológico
 
 - **PseInt**
 
@@ -80,7 +81,7 @@ Voy a crear un repositorio por cada materia cursada, en esta lista encontrarán 
 ---
 
 
-## Por favor: 🎁
+## Por favor: 
 
 - Compartí este contenido con otros 📢
 
