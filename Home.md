@@ -1,4 +1,4 @@
-# <img width="100" height="100" src="https://img.icons8.com/clouds/100/workstation.png" alt="workstation"/>UTN-FRSR-Programación - Wiki<img width="100" height="100" src="https://img.icons8.com/clouds/100/workstation.png" alt="workstation"/>
+# <img width="80" height="80" src="https://img.icons8.com/clouds/80/workstation.png" alt="workstation"/>UTN-FRSR-Programación - Wiki
 
 
 Bienvenidos, aquí encontrarán todos mis estudios de Programación en la **Universidad Tecnológica Nacional**(**UTN**) (Sede: Mendoza- San Rafael).
@@ -7,7 +7,7 @@ Voy a crear un repositorio por cada materia cursada, en esta lista encontrarán 
 
 ## <img width="40" height="40" src="https://img.icons8.com/clouds/40/workstation.png" alt="workstation"/> Pre ingreso
 
-| PreIngreso |
+| Pre Ingreso |
 | -----------|
 | [Matemáticas y Programación](https://github.com/eugenia1984/UTNFRSR-ingreso)  <img src="https://img.icons8.com/emoji/30/null/party-popper.png"/>aprobado |
 
